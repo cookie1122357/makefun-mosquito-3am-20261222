@@ -1,8 +1,8 @@
 import os
 
 ENTRY = (
-    "At 3 a.m. in my bedroom, a mosquito chose my left ankle "
-    "like it had reserved it."
+    "3 a.m., dark bedroom - one mosquito skipped everything "
+    "and bit the exact center of my left ankle."
 )
 
 
